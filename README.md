@@ -5,7 +5,8 @@
 
 Пушистый серый котёнок-хионг с голубым бантиком в белый горошек живёт поверх окон на вашем рабочем столе: гуляет, спит, играет, мурчит, пугается громких звуков, приносит записки и показывает мемы.
 
-![Обложка](video/desktop-little-kitten-vk-pinned.png)
+<img width="1920" height="1080" alt="desktop-little-kitten-vk-pinned" src="https://github.com/user-attachments/assets/9388c82d-fcbe-4f3f-b0c7-d607b7c1ef4a" />
+
 
 ## Возможности
 
